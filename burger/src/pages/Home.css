@@ -1,0 +1,28 @@
+/* Для планшетов и телефонов */
+@media (max-width: 992px) {
+  /* Баннер: текст сверху, картинка снизу */
+  .hero-section { 
+    flex-direction: column;
+    text-align: center;
+    height: auto;
+    padding-top: 50px;
+  }
+
+  .hero-image {
+    display: none; /* Или можно уменьшить, но на телефонах лучше скрыть лишнее */
+  }
+
+  /* Сетка категорий: делаем по 2 или 3 в ряд, вместо 6 */
+  .categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 10px;
+  }
+
+  /* Логотипы ресторанов */
+  .restaurants-logos {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+}

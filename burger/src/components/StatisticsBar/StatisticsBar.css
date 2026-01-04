@@ -1,0 +1,78 @@
+/* --- Стили для компонента StatisticsBar --- */
+
+.statistics-bar-container {
+    /* Контейнер для центрирования и управления отступами */
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+}
+
+.statistics-bar {
+    display: flex;
+    /* Ярко-оранжевый цвет фона, как на изображении */
+    background-color: #ff8c00; 
+    color: white;
+    border-radius: 12px;
+    /* Небольшая тень для объема */
+    box-shadow: 0 4px 10px rgba(255, 140, 0, 0.4); 
+    /* Максимальная ширина для контроля размера */
+    max-width: 1200px;
+    width: 100%;
+    /* Отступы внутри блока */
+    padding: 20px 0;
+}
+
+.stat-item {
+    flex: 1; /* Распределяем поровну между 4 элементами */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px 0;
+    
+    /* Разделители между элементами */
+    border-right: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* Удаляем разделитель у последнего элемента */
+.stat-item:last-child {
+    border-right: none;
+}
+
+.stat-number {
+    font-size: 2.5em; /* Крупный размер для цифр */
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.stat-label {
+    font-size: 0.9em; /* Меньший размер для подписи */
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+/* Адаптивность для маленьких экранов (телефонов) */
+@media (max-width: 768px) {
+    .statistics-bar {
+        /* Переключение на вертикальное расположение для узких экранов */
+        flex-direction: column;
+        padding: 0;
+    }
+    
+    .stat-item {
+        border-right: none;
+        /* Горизонтальный разделитель */
+        border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+        padding: 15px 0;
+    }
+    
+    .stat-item:last-child {
+        border-bottom: none;
+    }
+    
+    .stat-number {
+        font-size: 2em;
+    }
+}
